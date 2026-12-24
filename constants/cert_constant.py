@@ -4,6 +4,7 @@ class CertificateType(Enum):
     ISTQB = [
         {"key": "CTFL", "name": "Certified Tester Foundation Level 4.0", "description": "The ISTQB® Certified Tester Foundation Level 4.0 (CTFL 4.0) certification provides essential testing knowledge that can be put to practical use as well as the terminology and concepts used worldwide in the testing domain. The CTFL 4.0 certification is relevant across software delivery approaches and practices whether Agile, Waterfall or DevOps with continuous integration, continuous delivery and continuous testing."},
         {"key":"CTAI", "name": "Certified Tester AI Testing v2.0", "description": "The ISTQB® Certified Tester AI Testing v2.0 (CT-AI) certification provides a comprehensive introduction to testing AI-based systems, with a primary focus on machine learning and including key concepts and testing approaches for generative AI."},
+        {"key": "CTGenAI", "name": "Certified Tester – Testing with Generative AI", "description": "Building on version 1.0, the updated ISTQB® CT-GenAI v1.1 syllabus gives testers a practical, market-aligned guide to applying LLMs and GenAI across the entire testing lifecycle. It emphasizes real-world use cases, advanced prompt engineering, and responsible AI adoption—covering key risks such as hallucinations, bias, security, privacy, and environmental impact."}
     ]
 
     @classmethod
