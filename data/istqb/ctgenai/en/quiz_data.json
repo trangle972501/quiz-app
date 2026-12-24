@@ -1,0 +1,768 @@
+[
+    {
+        "id": "1",
+        "question": "Match each type of AI technology (1-4) with its CORRECT description (A-D):\n1. Symbolic AI\n2. Classical machine learning\n3. Deep learning\n4. Generative AI\n\nA. Uses neural networks to automatically learn features from data.\nB. Uses rule-based systems to mimic human decision-making.\nC. Uses deep learning to create new data by learning from its training data.\nD. Uses a data-driven approach that requires feature selection.",
+        "options": [
+            "a) 1D, 2B, 3A, 4C",
+            "b) 1D, 2C, 3B, 4A",
+            "c) 1C, 2B, 3D, 4A",
+            "d) 1B, 2D, 3A, 4C"
+        ],
+        "answer": [
+            "d) 1B, 2D, 3A, 4C"
+        ],
+        "explaination": {
+            "a) 1D, 2B, 3A, 4C": "Incorrect! Symbolic AI is rule-based (B), not D, and classical ML is data-driven with feature selection (D), not B.",
+            "b) 1D, 2C, 3B, 4A": "Incorrect! Classical ML is D, not C, and deep learning is A, not B.",
+            "c) 1C, 2B, 3D, 4A": "Incorrect! Symbolic AI is B, not C, and deep learning is A, not D.",
+            "d) 1B, 2D, 3A, 4C": "Correct! Symbolic AI uses a rule-based system to mimic human decision-making, representing knowledge using symbols and logical rules(1B).\n Classical machine learning uses a data-driven approach that requires data preparation, feature selection and model training (2D). \nDeep learning uses neural networks (machine learning structures) to automatically learn features from data (3A). \nGenerative AI uses deep learning techniques to create new data by learning and mimicking patterns from its training data (4C)."
+        }
+    },
+    {
+        "id": "2",
+        "question": "Consider the realm of Large Language Models (LLMs). Which of the following options BEST explains why context window limitations affect LLM’s text processing capabilities?",
+        "options": [
+            "a) Because context windows restrict temporal processing sequences, preventing LLMs from maintaining chronological consistency across extended text analysis.",
+            "b) Because context windows prevent cross-referencing capabilities, limiting LLMs’ ability to connect information across different document sources simultaneously.",
+            "c) Because context windows force LLMs to discard earlier information, which may contain relevant details needed for understanding later content.",
+            "d) Because context windows constrain parsing granularity levels, restricting LLMs from adjusting between character-level and document-level analysis approaches."
+        ],
+        "answer": [
+            "c) Because context windows force LLMs to discard earlier information, which may contain relevant details needed for understanding later content."
+        ],
+        "explaination": {
+            "a) Because context windows restrict temporal processing sequences, preventing LLMs from maintaining chronological consistency across extended text analysis.": "Incorrect! Context windows limit how much text can be considered at once, they do not control temporal sequencing.",
+            "b) Because context windows prevent cross-referencing capabilities, limiting LLMs’ ability to connect information across different document sources simultaneously.": "Incorrect! Context windows limit the scope of the current input, not cross-document referencing.",
+            "c) Because context windows force LLMs to discard earlier information, which may contain relevant details needed for understanding later content.": "Correct! When text exceeds the context window, the model cannot consider all of it at once and effectively drops tokens outside the window.",
+            "d) Because context windows constrain parsing granularity levels, restricting LLMs from adjusting between character-level and document-level analysis approaches.": "Incorrect! Context windows do not determine parsing granularity; they limit the amount of text processed at once."
+        }
+    },
+    {
+        "id": "3",
+        "question": "Which of the following statements BEST describes tokenization in processing text for LLMs?",
+        "options": [
+            "a) Tokenization converts tokens into high-dimensional vectors to capture their meaning.",
+            "b) Tokenization creates the building blocks used to understand and generate text.",
+            "c) Tokenization generates contextually appropriate responses using neural networks.",
+            "d) Tokenization predicts the next token in a sequence based on learned relationships."
+        ],
+        "answer": [
+            "b) Tokenization creates the building blocks used to understand and generate text."
+        ],
+        "explaination": {
+            "a) Tokenization converts tokens into high-dimensional vectors to capture their meaning.": "Incorrect! This describes embeddings, not tokenization.",
+            "b) Tokenization creates the building blocks used to understand and generate text.": "Correct! Tokenization splits text into smaller units (tokens) that are the building blocks LLMs use to understand and generate text.",
+            "c) Tokenization generates contextually appropriate responses using neural networks.": "Incorrect! This describes the general function of an LLM, not tokenization.",
+            "d) Tokenization predicts the next token in a sequence based on learned relationships.": "Incorrect! This describes how LLMs generate text, not tokenization."
+        }
+    },
+    {
+        "id": "4",
+        "question": "In the context of software testing, which of the following statements (i-v) about foundation, instruction-tuned, and reasoning LLMs are CORRECT?\n\ni. Foundation LLMs excel at generating test cases from high-level requirements without structured input.\nii. Reasoning LLMs excel at creating test scripts that strictly follow predefined organizational templates.\niii. Instruction-tuned LLMs excel at autonomously prioritizing test execution based on real-time user feedback.\niv. Reasoning LLMs excel at synthesizing data from defect reports to detect trends and prioritize test efforts.\nv. Instruction-tuned LLMs excel at generating test cases that adhere to Gherkin language syntax.",
+        "options": [
+            "a) i, ii, and iii",
+            "b) ii, iii, and iv",
+            "c) i, ii, and v",
+            "d) iv, and v"
+        ],
+        "answer": [
+            "d) iv, and v"
+        ],
+        "explaination": {
+            "a) i, ii, and iii": "Incorrect! Statements i, ii and iii are all incorrect.\n i. Is not correct. While foundation LLMs can generate test cases, they do not inherently 'excel' at this task without structured input. Generating test cases without structured input misrepresents their capabilities. \n ii. Is not correct. Creating template-based test scripts requires executing explicit instructions, which is the role of instruction-tuned LLMs, not reasoning LLMs. Reasoning LLMs specialize in logical inference and problem-solving, not rigid template adherence.\n iii. Is not correct. Instruction-tuned LLMs are designed to follow structured prompts, not make autonomous decisions. Prioritizing tests based on feedback requires reasoning, which is beyond their scope.",
+            "b) ii, iii, and iv": "Incorrect! Statements ii and iii are incorrect. \n ii. Is not correct. Creating template-based test scripts requires executing explicit instructions, which is the role of instruction-tuned LLMs, not reasoning LLMs. Reasoning LLMs specialize in logical inference and problem-solving, not rigid template adherence.\n iii. Is not correct. Instruction-tuned LLMs are designed to follow structured prompts, not make autonomous decisions. Prioritizing tests based on feedback requires reasoning, which is beyond their scope.",
+            "c) i, ii, and v": "Incorrect! Statements i and ii are incorrect. \n i. Is not correct. While foundation LLMs can generate test cases, they do not inherently 'excel' at this task without structured input. Generating test cases without structured input misrepresents their capabilities. \n ii. Is not correct. Creating template-based test scripts requires executing explicit instructions, which is the role of instruction-tuned LLMs, not reasoning LLMs. Reasoning LLMs specialize in logical inference and problem-solving, not rigid template adherence.",
+            "d) iv, and v": "Correct! iv. Is correct. Reasoning LLMs are explicitly designed for synthesizing multiple data sources and performing logical inference, problem-solving, and decision-making. Detecting trends and prioritizing test efforts aligns with their role in contextual analysis and the description provided.\n v.Is correct. Instruction-tuned LLMs are specifically trained to followinstructions, including adhering to requested formats, styles, and syntax rules. Generating test cases conforming to Gherkin language syntax, is a task well-suited to their capabilities."
+        }
+    },
+    {
+        "id": "5",
+        "question": "Which of the following statements BEST describes the relation between multimodal LLMs and vision-language models?",
+        "options": [
+            "a) Multimodal LLMs are a subset of vision-language models designed to handle diverse inputs.",
+            "b) Vision-language models are a subset of multimodal LLMs focusing on visual and textual data.",
+            "c) Vision-language models are unrelated to multimodal LLMs and focus only on the user interface.",
+            "d) Multimodal LLMs and vision-language models are interchangeable terms."
+        ],
+        "answer": [
+            "b) Vision-language models are a subset of multimodal LLMs focusing on visual and textual data."
+        ],
+        "explaination": {
+            "a) Multimodal LLMs are a subset of vision-language models designed to handle diverse inputs.": "Incorrect! It is the reverse: vision-language models are a subset of multimodal LLMs.",
+            "b) Vision-language models are a subset of multimodal LLMs focusing on visual and textual data.": "Correct! Vision-language models integrate visual and textual data, so they are a subset of multimodal LLMs.",
+            "c) Vision-language models are unrelated to multimodal LLMs and focus only on the user interface.": "Incorrect! Vision-language models are closely related to multimodal LLMs and cover both visual and textual data.",
+            "d) Multimodal LLMs and vision-language models are interchangeable terms.": "Incorrect! The two have distinct scopes and are not interchangeable."
+        }
+    },
+    {
+        "id": "6",
+        "question": "Which TWO of the following options represent key capabilities of LLMs in test tasks?",
+        "options": [
+            "a) Identifying ambiguities and inconsistencies in requirements.",
+            "b) Generating complete application code for deployment.",
+            "c) Automating the execution of all test scripts without human intervention.",
+            "d) Performing exploratory testing on software applications.",
+            "e) Creating diverse test data with various combinations and boundary values."
+        ],
+        "answer": [
+            "a) Identifying ambiguities and inconsistencies in requirements.",
+            "e) Creating diverse test data with various combinations and boundary values."
+        ],
+        "explaination": {
+            "a) Identifying ambiguities and inconsistencies in requirements.": "Correct! LLMs can analyze requirements and identify ambiguities and inconsistencies.",
+            "b) Generating complete application code for deployment.": "Incorrect! Generating complete application code is not a key LLM capability for test tasks.",
+            "c) Automating the execution of all test scripts without human intervention.": "Incorrect! LLMs can support test automation but do not fully execute or automate test scripts without human oversight.",
+            "d) Performing exploratory testing on software applications.": "Incorrect! Exploratory testing relies on human creativity, experience and decision-making.",
+            "e) Creating diverse test data with various combinations and boundary values.": "Correct! LLMs can generate diverse test data, including combinations and boundary values."
+        }
+    },
+    {
+        "id": "7",
+        "question": "Which of the following statements BEST explains the difference between AI chatbots and LLM-powered testing applications in the context of software testing?",
+        "options": [
+            "a) AI chatbots are more suited for specific test tasks, while LLM-powered testing applications focus on ad hoc interactions.",
+            "b) Both AI chatbots and LLM-powered testing applications are designed to perform identical tasks without any configuration differences.",
+            "c) LLM-powered testing applications rely on conversational prompts, while AI chatbots require integration into test tools and test processes.",
+            "d) AI chatbots offer conversational interfaces for ad hoc test tasks, while LLM-powered testing applications provide customized solutions for specific test tasks."
+        ],
+        "answer": [
+            "d) AI chatbots offer conversational interfaces for ad hoc test tasks, while LLM-powered testing applications provide customized solutions for specific test tasks."
+        ],
+        "explaination": {
+            "a) AI chatbots are more suited for specific test tasks, while LLM-powered testing applications focus on ad hoc interactions.": "Incorrect! It is the other way round: chatbots suit ad hoc interactions, while testing applications suit specific tasks.",
+            "b) Both AI chatbots and LLM-powered testing applications are designed to perform identical tasks without any configuration differences.": "Incorrect! They have distinct purposes and configurability.",
+            "c) LLM-powered testing applications rely on conversational prompts, while AI chatbots require integration into test tools and test processes.": "Incorrect! Testing applications integrate into test processes; chatbots are used through conversational prompts.",
+            "d) AI chatbots offer conversational interfaces for ad hoc test tasks, while LLM-powered testing applications provide customized solutions for specific test tasks.": "Correct! Chatbots provide conversational interfaces for ad hoc tasks, while LLM-powered testing applications deliver customized solutions for specific needs."
+        }
+    },
+    {
+        "id": "8",
+        "question": "A tester is examining a structured prompt used to obtain LLM assistance for performance test analysis. One of the components of this prompt reads: “Test reports from performance testing tools, system monitoring logs during peak usage periods, and application performance benchmarks from previous releases”.\n\nIn which component of the six-part prompt structure would this description MOST LIKELY appear?",
+        "options": [
+            "a) Context",
+            "b) Input data",
+            "c) Constraints",
+            "d) Output format"
+        ],
+        "answer": [
+            "b) Input data"
+        ],
+        "explaination": {
+            "a) Context": "Incorrect! Context gives background about the system or environment, not the specific data to analyze.",
+            "b) Input data": "Correct! The description lists the actual data sources the LLM will process.",
+            "c) Constraints": "Incorrect! Constraints restrict how the task is performed; this lists data sources.",
+            "d) Output format": "Incorrect! Output format describes how results should be presented, and this line does not mention presentation."
+        }
+    },
+    {
+        "id": "9",
+        "question": "A tester wants an LLM to analyze a requirements specification for potential defects. In the structured prompt the tester is using, one line reads: “The potential defects must be provided in a markdown table with the following columns: ID, requirement reference, defect type, description, severity”.\n\nIn which component of the six-part prompt structure would this line MOST LIKELY appear?",
+        "options": [
+            "a) Instructions",
+            "b) Constraints",
+            "c) Output format",
+            "d) Context"
+        ],
+        "answer": [
+            "c) Output format"
+        ],
+        "explaination": {
+            "a) Instructions": "Incorrect! Instructions say what task to perform, while this line says how to format the results.",
+            "b) Constraints": "Incorrect! The line does not restrict the analysis, it specifies the presentation format.",
+            "c) Output format": "Correct! It specifies the output structure (markdown table and its columns).",
+            "d) Context": "Incorrect! It provides no background information; it is about formatting the output."
+        }
+    },
+    {
+        "id": "10",
+        "question": "Which of the following BEST differentiates prompt chaining, few-shot prompting, and meta prompting techniques?",
+        "options": [
+            "a) Prompt chaining focuses on providing examples, few-shot prompting breaks tasks into subtasks, and meta prompting refines prompts manually.",
+            "b) Few-shot prompting provides guidance with examples, prompt chaining breaks tasks into multiple prompts, and meta prompting allows the model to iteratively refine its own prompts.",
+            "c) Meta prompting emphasizes breaking down tasks into steps, prompt chaining uses examples, and few-shot prompting focuses on manual optimization of prompts.",
+            "d) Prompt chaining provides guidance without examples, few-shot provides guidance with examples, and meta prompting relies on tester-defined prompts."
+        ],
+        "answer": [
+            "b) Few-shot prompting provides guidance with examples, prompt chaining breaks tasks into multiple prompts, and meta prompting allows the model to iteratively refine its own prompts."
+        ],
+        "explaination": {
+            "a) Prompt chaining focuses on providing examples, few-shot prompting breaks tasks into subtasks, and meta prompting refines prompts manually.": "Incorrect! The techniques are swapped: prompt chaining breaks tasks into prompts, few-shot provides examples, and meta prompting is LLM-driven refinement, not manual.",
+            "b) Few-shot prompting provides guidance with examples, prompt chaining breaks tasks into multiple prompts, and meta prompting allows the model to iteratively refine its own prompts.": "Correct! Few-shot gives examples, prompt chaining decomposes tasks into multiple prompts, and meta prompting has the model refine its own prompts.",
+            "c) Meta prompting emphasizes breaking down tasks into steps, prompt chaining uses examples, and few-shot prompting focuses on manual optimization of prompts.": "Incorrect! Each technique is mislabeled here: meta prompting is not step-breaking, and prompt chaining is not example-based.",
+            "d) Prompt chaining provides guidance without examples, few-shot provides guidance with examples, and meta prompting relies on tester-defined prompts.": "Incorrect! Prompt chaining is stepwise decomposition, not guidance without examples, and meta prompting is not tester-defined only."
+        }
+    },
+    {
+        "id": "11",
+        "question": "What is the primary function of a system prompt in interactions with LLMs?",
+        "options": [
+            "a) To provide a framework for the LLM behavior for the entire conversation.",
+            "b) To provide specific questions or instructions from the user to the LLM.",
+            "c) To adjust dynamically with each user interaction and set the conversation's context.",
+            "d) To include visible input from the user and set rules for the conversation."
+        ],
+        "answer": [
+            "a) To provide a framework for the LLM behavior for the entire conversation."
+        ],
+        "explaination": {
+            "a) To provide a framework for the LLM behavior for the entire conversation.": "Correct! The system prompt stays constant across the session and sets the framework for how the LLM responds.",
+            "b) To provide specific questions or instructions from the user to the LLM.": "Incorrect! This describes a user prompt, not a system prompt.",
+            "c) To adjust dynamically with each user interaction and set the conversation's context.": "Incorrect! The system prompt does not change dynamically; it remains constant.",
+            "d) To include visible input from the user and set rules for the conversation.": "Incorrect! The system prompt is hidden and does not contain visible user input."
+        }
+    },
+    {
+        "id": "12",
+        "question": "You are tasked with applying the following test approach to a set of stable requirements for a new project: generate test conditions, prioritize them based on risk level, and identify potential coverage gaps. The requirements have already been thoroughly reviewed for defects.\n\nWhich of the following sequences of steps (i-v) should you follow to effectively apply Generative AI to implement this test approach using a prompt chaining technique to implement this test approach?\n\ni. Submit the requirements to the LLM and prompt it to produce test conditions based on those requirements.\nii. Provide the test conditions to the LLM, ensuring it understands the context for prioritization, and prompt it to prioritize those test conditions accordingly.\niii. Provide the prioritized test conditions to the LLM and prompt it to analyze them to determine whether all aspects of the requirements are addressed in the test conditions.\niv. Submit the requirements to the LLM and prompt it to produce prioritized test conditions that address all aspects of the requirements.\nv. Submit the requirements to the LLM and prompt it to detect inconsistencies and ambiguities in those requirements.",
+        "options": [
+            "a) i, ii, and iii",
+            "b) iv, and ii",
+            "c) i, iii, and v",
+            "d) v, and iv"
+        ],
+        "answer": [
+            "a) i, ii, and iii"
+        ],
+        "explaination": {
+            "a) i, ii, and iii": "Correct! \n i. Is correct because it ensures the process begins with generating test conditions from the requirements which aligns with the syllabus description that test analysis with GenAI involves generating test conditions based on the test basis, for example on requirements. \n ii. Is correct because it clarifies the need for acceptance criteria (test conditions) to improve LLM-generated outputs and follows the syllabus guidance that LLMs can prioritize test conditions based on risk level when provided with proper context. \n iii. Is correct because it directs the LLM to perform coverage analysis, addressing all aspects of the requirements, which matches the syllabus statement that LLMs can perform coverage analysis to determine whether all aspects of the test basis are covered.",
+            "b) iv, and ii": "Incorrect! \n iv. Is not correct because relying on minimal input without guidance does not align with the prompt chaining technique or ensure effectiveness. This options attempts to do everything in one step rather than breaking it down.",
+            "c) i, iii, and v": "Incorrect! \n v. Is not correct because defect identification is not central to the test objective of generating prioritized test conditions and identifying coverage gaps. The scenario specifically states the requirements are stable and already thoroughly reviewed for defects (which typically include ambiguities and inconsistencies).",
+            "d) v, and iv": "Incorrect! iv. Is not correct because relying on minimal input without guidance does not align with the prompt chaining technique or ensure effectiveness. This options attempts to do everything in one step rather than breaking it down. \n v. Is not correct because defect identification is not central to the test objective of generating prioritized test conditions and identifying coverage gaps. The scenario specifically states the requirements are stable and already thoroughly reviewed for defects (which typically include ambiguities and inconsistencies)."
+        }
+    },
+    {
+        "id": "13",
+        "question": "Consider applying the few-shot structured prompting technique to generate Gherkin-style test cases (i.e., scenario-based) for the following user story and acceptance criterion:\n- User story: “As a user, I want to reset my password so that I can regain access to my account if I forget it.”\n- Acceptance criterion: “When a user submits a registered email address then they receive a password reset email.”\n\nYou can rely on predefined examples that include user stories, acceptance criteria, and Gherkin-style test cases. Your task is to create a prompt to guide the LLM in generating accurate test cases aligned with the acceptance criterion for the user story above.\n\nWhich one of the following prompts is BEST suited to this task?",
+        "options": [
+            "a) Prompt A\nRole: Act as a test analyst.\nContext: You are testing a password reset functionality.\nInstruction: Generate Gherkin-style test cases for the user story and acceptance criterion. using the following predefined examples as a guide: << predefined examples >>.\nInput Data: <<< user story >>> and <<< acceptance criterion >>>.\nConstraints: Rely on best practices to create test cases.\nOutput Format: Generate test cases with expected results.",
+            "b) Prompt B\nRole: Act as a test analyst specializing in Gherkin-style test cases.\nContext: You are testing a password reset functionality.\nInstruction: Generate Gherkin-style test cases for the user story and acceptance criterion, using the following predefined examples as a guide: << predefined examples >>.\nInput Data: <<< user story >>> and <<< acceptance criterion >>>.\nConstraints: Use \"Given-When-Then\" syntax and ensure alignment with the acceptance criterion.\nOutput Format: Respect the given Gherkin-style test case format.",
+            "c) Prompt C\nRole: Act as a test analyst.\nContext: You are testing a password reset functionality.\nInstruction: Generate Gherkin-style test cases for the user story and acceptance criterion. Rely on best practices to create test cases.\nInput Data: <<< user story >>> and <<< acceptance criterion >>>.\nConstraints: Use \"Given-When-Then\" syntax and ensure alignment with the acceptance criterion.\nOutput Format: Respect the given Gherkin-style test case format.",
+            "d) Prompt D\nRole: Act as a test analyst.\nContext: You are testing a password reset functionality.\nInstruction: Generate at least two Gherkin-style test cases for the user story and acceptance criterion. Focus on edge cases.\nInput Data: <<< user story >>> and <<< acceptance criterion >>>.\nConstraints: Ensure all test cases follow \"Given-When-Then\" syntax.\nOutput Format: Respect the given Gherkin-style test case format."
+        ],
+        "answer": [
+            "b) Prompt B\nRole: Act as a test analyst specializing in Gherkin-style test cases.\nContext: You are testing a password reset functionality.\nInstruction: Generate Gherkin-style test cases for the user story and acceptance criterion, using the following predefined examples as a guide: << predefined examples >>.\nInput Data: <<< user story >>> and <<< acceptance criterion >>>.\nConstraints: Use \"Given-When-Then\" syntax and ensure alignment with the acceptance criterion.\nOutput Format: Respect the given Gherkin-style test case format."
+        ],
+        "explaination": {
+            "a) Prompt A\nRole: Act as a test analyst.\nContext: You are testing a password reset functionality.\nInstruction: Generate Gherkin-style test cases for the user story and acceptance criterion. using the following predefined examples as a guide: << predefined examples >>.\nInput Data: <<< user story >>> and <<< acceptance criterion >>>.\nConstraints: Rely on best practices to create test cases.\nOutput Format: Generate test cases with expected results.": "Incorrect! It uses predefined examples but does not require Given-When-Then syntax and relies on vague best practices.",
+            "b) Prompt B\nRole: Act as a test analyst specializing in Gherkin-style test cases.\nContext: You are testing a password reset functionality.\nInstruction: Generate Gherkin-style test cases for the user story and acceptance criterion, using the following predefined examples as a guide: << predefined examples >>.\nInput Data: <<< user story >>> and <<< acceptance criterion >>>.\nConstraints: Use \"Given-When-Then\" syntax and ensure alignment with the acceptance criterion.\nOutput Format: Respect the given Gherkin-style test case format.": "Correct! It is comprehensive: it uses the predefined examples for few-shot guidance, requires Given-When-Then syntax, and ensures alignment with the acceptance criterion.",
+            "c) Prompt C\nRole: Act as a test analyst.\nContext: You are testing a password reset functionality.\nInstruction: Generate Gherkin-style test cases for the user story and acceptance criterion. Rely on best practices to create test cases.\nInput Data: <<< user story >>> and <<< acceptance criterion >>>.\nConstraints: Use \"Given-When-Then\" syntax and ensure alignment with the acceptance criterion.\nOutput Format: Respect the given Gherkin-style test case format.": "Incorrect! It does not use the predefined examples, so it is not few-shot prompting.",
+            "d) Prompt D\nRole: Act as a test analyst.\nContext: You are testing a password reset functionality.\nInstruction: Generate at least two Gherkin-style test cases for the user story and acceptance criterion. Focus on edge cases.\nInput Data: <<< user story >>> and <<< acceptance criterion >>>.\nConstraints: Ensure all test cases follow \"Given-When-Then\" syntax.\nOutput Format: Respect the given Gherkin-style test case format.": "Incorrect! It focuses on edge cases and drops comprehensive coverage and the use of examples."
+        }
+    },
+    {
+        "id": "14",
+        "question": "You are tasked with applying structured prompting to analyze regression test results. Here is an initial draft of the prompt:\nRole: Act as a test analyst.\nContext: Analyze raw regression test results from a recent test execution cycle.\nInstruction: Identify discrepancies in the test results.\nInput Data: Use the attached file containing raw test results.\nConstraints: Use the known anomalies list for cross-checking.\nOutput Format: Provide a list of discrepancies using a table format.\n\nYou are asked to improve this prompt. Which of the following improvements would BEST align the prompt with structured prompt engineering best practices for comprehensive regression test report analysis?",
+        "options": [
+            "a) Add a step to cluster similar issues and cross-check findings against the known anomalies list.",
+            "b) Specify that the role is a regression test analyst specializing in actionable insights.",
+            "c) Expand the instruction to include separating expected results and actual results, clustering issues, and highlighting discrepancies.",
+            "d) Include references to regression testing principles such as \"Given-When-Then\" in the constraints."
+        ],
+        "answer": [
+            "c) Expand the instruction to include separating expected results and actual results, clustering issues, and highlighting discrepancies."
+        ],
+        "explaination": {
+            "a) Add a step to cluster similar issues and cross-check findings against the known anomalies list.": "Incorrect! It covers clustering and cross-checking but misses other critical steps such as separating expected and actual results.",
+            "b) Specify that the role is a regression test analyst specializing in actionable insights.": "Incorrect! It improves role clarity but does not expand the instructions or structured steps.",
+            "c) Expand the instruction to include separating expected results and actual results, clustering issues, and highlighting discrepancies.": "Correct! It expands the instruction with all critical analysis steps: separating expected and actual results, clustering issues, and highlighting discrepancies.",
+            "d) Include references to regression testing principles such as \"Given-When-Then\" in the constraints.": "Incorrect! It adds constraints that are irrelevant to the regression analysis task."
+        }
+    },
+    {
+        "id": "15",
+        "question": "You are using an LLM to assist in preparing actionable test metrics from raw data. The metrics include test progress, defect trends, and coverage, which are graphically displayed and explained with text. Your goal is to improve the test process to ensure the generated metrics are accurate, actionable, and easily interpretable by stakeholders.\n\nHere is an initial draft of a prompt used to instruct the AI:\nRole: Act as a test manager.\nContext: You are provided with raw data from test tools.\nInstruction: Generate test progress metrics, defect trend metrics, and coverage metrics from the raw data.\nInput Data: Use the attached file containing raw test results.\nConstraints: Ensure that the output is concise and understandable.\nOutput Format: Display metrics on a dashboard.\n\nYou are asked to improve this prompt. Which of the following improvements would BEST enhance the LLM’s ability to produce accurate and actionable metrics?",
+        "options": [
+            "a) Specify that the role is a test manager focusing on actionable insights and decision support, ensuring comprehensive analysis of test data.",
+            "b) Add an instruction to include potential risks identified from the trends in the generated metrics, along with their impact assessment and priority levels.",
+            "c) Expand the output format to include a plain-language summary that interprets the metrics and outlines next steps for stakeholders.",
+            "d) Emphasize constraints that the output is also easily interpretable by stakeholders, using clear language and avoiding technical jargon throughout the response."
+        ],
+        "answer": [
+            "c) Expand the output format to include a plain-language summary that interprets the metrics and outlines next steps for stakeholders."
+        ],
+        "explaination": {
+            "a) Specify that the role is a test manager focusing on actionable insights and decision support, ensuring comprehensive analysis of test data.": "Incorrect! Clarifying the role does not add a concrete instruction that improves accuracy or interpretability.",
+            "b) Add an instruction to include potential risks identified from the trends in the generated metrics, along with their impact assessment and priority levels.": "Incorrect! A risk analysis could distract from the core metrics and does not make results clear to stakeholders.",
+            "c) Expand the output format to include a plain-language summary that interprets the metrics and outlines next steps for stakeholders.": "Correct! A plain-language summary that interprets the metrics and outlines next steps directly supports stakeholder understanding and actionability.",
+            "d) Emphasize constraints that the output is also easily interpretable by stakeholders, using clear language and avoiding technical jargon throughout the response.": "Incorrect! It restates an existing constraint without specific guidance on how to achieve interpretability."
+        }
+    },
+    {
+        "id": "16",
+        "question": "Your goal is to create test cases for an AI-based system that suffers from the test oracle problem, preventing you from determining expected results. You can only count on a few existing test cases with known expected results. Through appropriate analysis, you have identified a set of well-defined transformation rules that specify how changes to inputs affect expected results. These rules can be applied to all existing test cases. You have decided to rely on Generative AI, providing a given LLM with the following information: the existing test cases with their inputs and expected results, a clear description of the transformation rules, and guidelines for generating additional test cases by precisely applying these rules to the relevant existing test cases. With the specified information, the chosen LLM can directly generate additional test cases in line with your expectations.\n\nWhich of the following prompting techniques is BEST suited to achieve your goal in this scenario?",
+        "options": [
+            "a) Few-shot prompting",
+            "b) Prompt chaining",
+            "c) Meta prompting",
+            "d) Zero-shot prompting"
+        ],
+        "answer": [
+            "a) Few-shot prompting"
+        ],
+        "explaination": {
+            "a) Few-shot prompting": "Correct! The existing test cases with expected results act as examples that show the LLM how to apply the transformation rules to generate new test cases.",
+            "b) Prompt chaining": "Incorrect! Prompt chaining could work but would unnecessarily complicate this straightforward task.",
+            "c) Meta prompting": "Incorrect! Meta prompting could work but is not as direct and specific as few-shot for this task.",
+            "d) Zero-shot prompting": "Incorrect! Zero-shot would not use the existing test cases as examples, so it would be less effective."
+        }
+    },
+    {
+        "id": "17",
+        "question": "You are leveraging Generative AI to assist in testing an entertainment software application. The Generative AI model generates test cases for user interaction scenarios, test scripts for API interactions, and synthetic test data to address edge cases.\n\nTo effectively evaluate the Generative AI model’s performance and to refine prompts, which combination of metrics and actions BEST ensures comprehensive assessment and improvement?",
+        "options": [
+            "a) Evaluate the diversity of test cases to ensure varied input scenarios and use test execution success rate to validate the functionality of generated API test scripts.",
+            "b) Apply accuracy and completeness metrics to validate test cases against entertainment software requirements and rely on time efficiency to compare AI-generated test scripts with manual test efforts.",
+            "c) Focus on precision to ensure generated test data meets entertainment software compliance standards, while contextual fit and test execution success rate assesses the alignment and usability of test scripts.",
+            "d) Prioritize relevance and contextual fit for all outputs to maintain consistency with entertainment software requirements and include diversity metrics to expand edge case coverage."
+        ],
+        "answer": [
+            "a) Evaluate the diversity of test cases to ensure varied input scenarios and use test execution success rate to validate the functionality of generated API test scripts."
+        ],
+        "explaination": {
+            "a) Evaluate the diversity of test cases to ensure varied input scenarios and use test execution success rate to validate the functionality of generated API test scripts.": "Correct! Diversity covers varied scenarios and edge cases, and test execution success rate evaluates the reliability of the API test scripts.",
+            "b) Apply accuracy and completeness metrics to validate test cases against entertainment software requirements and rely on time efficiency to compare AI-generated test scripts with manual test efforts.": "Incorrect! Time efficiency alone does not evaluate coverage or execution reliability.",
+            "c) Focus on precision to ensure generated test data meets entertainment software compliance standards, while contextual fit and test execution success rate assesses the alignment and usability of test scripts.": "Incorrect! Precision and contextual fit do not address diversity or thoroughly evaluate API test script execution.",
+            "d) Prioritize relevance and contextual fit for all outputs to maintain consistency with entertainment software requirements and include diversity metrics to expand edge case coverage.": "Incorrect! Without execution success rate or accuracy, critical aspects of the evaluation are missed."
+        }
+    },
+    {
+        "id": "18",
+        "question": "Which of the following techniques for evaluating and iteratively refining prompts is BEST suited for determining why an LLM consistently generates test cases with wrong expected results that contradict the input requirements, thereby providing insights to optimize the prompt and prevent similar errors?",
+        "options": [
+            "a) Output analysis",
+            "b) A/B testing of prompts",
+            "c) Adjusting prompt length and specificity",
+            "d) Integrating user feedback"
+        ],
+        "answer": [
+            "a) Output analysis"
+        ],
+        "explaination": {
+            "a) Output analysis": "Correct! Output analysis examines outputs for inaccuracies and inconsistencies, revealing why the prompt misled the LLM.",
+            "b) A/B testing of prompts": "Incorrect! A/B testing compares prompt versions; it does not diagnose the cause of wrong expected results.",
+            "c) Adjusting prompt length and specificity": "Incorrect! Changing length and specificity can improve responses but does not directly address the cause of wrong expected results.",
+            "d) Integrating user feedback": "Incorrect! User feedback helps with usefulness and clarity but does not directly address the cause of wrong expected results."
+        }
+    },
+    {
+        "id": "19",
+        "question": "What is a hallucination in the context of LLM outputs?",
+        "options": [
+            "a) A logical error where the LLM fails to follow a multi-step reasoning process accurately.",
+            "b) A bias in the LLM output caused by the training data favoring certain perspectives.",
+            "c) A generation of irrelevant or factually incorrect output by the LLM for a given task.",
+            "d) A limitation of the LLM to understand non-English perspectives in test generation tasks."
+        ],
+        "answer": [
+            "c) A generation of irrelevant or factually incorrect output by the LLM for a given task."
+        ],
+        "explaination": {
+            "a) A logical error where the LLM fails to follow a multi-step reasoning process accurately.": "Incorrect! This describes reasoning errors, not hallucinations.",
+            "b) A bias in the LLM output caused by the training data favoring certain perspectives.": "Incorrect! This describes bias, not hallucinations.",
+            "c) A generation of irrelevant or factually incorrect output by the LLM for a given task.": "Correct! A hallucination is output that is factually incorrect or irrelevant to the given task.",
+            "d) A limitation of the LLM to understand non-English perspectives in test generation tasks.": "Incorrect! This describes bias from underrepresentation in training data, not hallucinations."
+        }
+    },
+    {
+        "id": "20",
+        "question": "You are using Generative AI to create test cases for an e-commerce (e-shop) application. The following features have been explicitly mentioned in the project briefing:\n• cart management\n• discount code application\n• order confirmation email generation\n\nBased on these details, which of the following AI-generated test cases MOST LIKELY represents a hallucination?",
+        "options": [
+            "a) Verify that a user can add multiple items to their cart and proceed to checkout.",
+            "b) Verify that a user cannot apply an expired discount code during checkout.",
+            "c) Verify that a user receives a confirmation email after successfully placing an order.",
+            "d) Verify that a user can create a wishlist to save favorite items for later."
+        ],
+        "answer": [
+            "d) Verify that a user can create a wishlist to save favorite items for later."
+        ],
+        "explaination": {
+            "a) Verify that a user can add multiple items to their cart and proceed to checkout.": "Incorrect! Cart management is explicitly mentioned in the briefing, so this test case is relevant.",
+            "b) Verify that a user cannot apply an expired discount code during checkout.": "Incorrect! Discount code application is explicitly mentioned in the briefing, so this test case is relevant.",
+            "c) Verify that a user receives a confirmation email after successfully placing an order.": "Incorrect! Order confirmation emails are explicitly mentioned in the briefing, so this test case is valid.",
+            "d) Verify that a user can create a wishlist to save favorite items for later.": "Correct! Wishlists are not mentioned in the project briefing, making this the most likely hallucinated test case."
+        }
+    },
+    {
+        "id": "21",
+        "question": "Which of the following options refers to a benefit that is MOST directly associated with using clear and structured input data formats when working with LLMs for test tasks?",
+        "options": [
+            "a) Helps reduce the effort to fine-tune the LLMs for test tasks.",
+            "b) Helps LLMs generate less ambiguous outputs for test tasks.",
+            "c) Helps LLMs generate more context-relevant outputs for test tasks.",
+            "d) Helps LLMs generate more creative outputs for test tasks."
+        ],
+        "answer": [
+            "b) Helps LLMs generate less ambiguous outputs for test tasks."
+        ],
+        "explaination": {
+            "a) Helps reduce the effort to fine-tune the LLMs for test tasks.": "Incorrect! Fine-tuning effort depends on training on a targeted dataset, not on the clarity of input formats.",
+            "b) Helps LLMs generate less ambiguous outputs for test tasks.": "Correct! Clear, structured input minimizes misunderstandings, which reduces ambiguity in outputs.",
+            "c) Helps LLMs generate more context-relevant outputs for test tasks.": "Incorrect! Context relevance depends mainly on providing the right context, not on the input format.",
+            "d) Helps LLMs generate more creative outputs for test tasks.": "Incorrect! Structured formats do not increase creativity; they require outputs that adhere to the format."
+        }
+    },
+    {
+        "id": "22",
+        "question": "Which strategy can help reduce variability in LLM outputs by narrowing the probability distribution during inference?",
+        "options": [
+            "a) Increasing the learning rate.",
+            "b) Lowering the temperature setting.",
+            "c) Increasing the random seed.",
+            "d) Lowering the random seed."
+        ],
+        "answer": [
+            "b) Lowering the temperature setting."
+        ],
+        "explaination": {
+            "a) Increasing the learning rate.": "Incorrect! The learning rate affects training, not output variability during inference.",
+            "b) Lowering the temperature setting.": "Correct! Temperature controls randomness by acting on the probability distribution during inference; lowering it makes outputs more consistent.",
+            "c) Increasing the random seed.": "Incorrect! A seed improves reproducibility but does not in itself narrow the probability distribution.",
+            "d) Lowering the random seed.": "Incorrect! The random seed does not narrow the probability distribution, whatever its value; it only affects reproducibility."
+        }
+    },
+    {
+        "id": "23",
+        "question": "Which of the following statements about data privacy concerns related to using Generative AI for software testing is INCORRECT?",
+        "options": [
+            "a) Generative AI can unintentionally expose sensitive data through its outputs.",
+            "b) Generative AI tools may store and process sensitive data without explicit user consent, leading to misuse.",
+            "c) Using Generative AI tools without adhering to data protection regulations, such as General Data Protection Regulation (GDPR), can lead to legal disputes.",
+            "d) An LLM is likely to expose real sensitive data if it hallucinates while generating synthetic test data, regardless of the data it was trained on."
+        ],
+        "answer": [
+            "d) An LLM is likely to expose real sensitive data if it hallucinates while generating synthetic test data, regardless of the data it was trained on."
+        ],
+        "explaination": {
+            "a) Generative AI can unintentionally expose sensitive data through its outputs.": "Incorrect! This is a valid privacy concern: outputs can reveal sensitive information accidentally.",
+            "b) Generative AI tools may store and process sensitive data without explicit user consent, leading to misuse.": "Incorrect! This is a valid privacy concern about storage and processing without consent.",
+            "c) Using Generative AI tools without adhering to data protection regulations, such as General Data Protection Regulation (GDPR), can lead to legal disputes.": "Incorrect! This is a valid privacy concern: non-compliance with regulations such as GDPR creates legal risk.",
+            "d) An LLM is likely to expose real sensitive data if it hallucinates while generating synthetic test data, regardless of the data it was trained on.": "Correct! This statement is the incorrect one. A hallucination produces synthetic data; it does not expose real sensitive data unless the model was trained on it."
+        }
+    },
+    {
+        "id": "24",
+        "question": "An attacker injects falsified test results into the training dataset of an LLM intended to recommend optimal test coverage strategies. What type of attack vector does this description BEST refer to?",
+        "options": [
+            "a) Malicious code generation",
+            "b) Context Manipulation",
+            "c) Request manipulation",
+            "d) Data poisoning"
+        ],
+        "answer": [
+            "d) Data poisoning"
+        ],
+        "explaination": {
+            "a) Malicious code generation": "Incorrect! Malicious code generation manipulates the LLM to produce backdoors during use, not training data.",
+            "b) Context Manipulation": "Incorrect! Context manipulation sends requests designed to extract confidential training data.",
+            "c) Request manipulation": "Incorrect! Request manipulation introduces data at runtime that disrupts the output.",
+            "d) Data poisoning": "Correct! Data poisoning manipulates training data, such as injecting falsified results into the training dataset."
+        }
+    },
+    {
+        "id": "25",
+        "question": "Match each type of attack vector against an LLM (1-4) with the corresponding example (A-D):\n1. Context Manipulation\n2. Request manipulation\n3. Data poisoning\n4. Malicious code generation\n\nA. An attacker maliciously modifies the data associated with traceability links between requirements and test cases into the dataset used for fine-tuning an LLM, compromising its accuracy in generating test cases from requirements.\nB. An attacker maliciously crafts and provides deceptive prompts that induce an LLM, fine-tuned to assist testers in automated test script generation, to produce vulnerable test scripts with hidden security flaws.\nC. An attacker maliciously provides large specially crafted prompts that induce an LLM, fine-tuned to assist testers in generating test cases, to accidentally reveal confidential API keys inherited from past test projects.\nD. An attacker maliciously submits carefully modified reference screenshots into a visual testing framework that uses an LLM for comparative visual analysis, to trick the LLM into systematically ignoring genuine UI issues during regression testing.",
+        "options": [
+            "a) 1C, 2D, 3A, 4B",
+            "b) 1B, 2D, 3A, 4C",
+            "c) 1D, 2C, 3B, 4A",
+            "d) 1C, 2B, 3D, 4A"
+        ],
+        "answer": [
+            "a) 1C, 2D, 3A, 4B"
+        ],
+        "explaination": {
+            "a) 1C, 2D, 3A, 4B": "Correct! 1C (Context Manipulation is based on sending requests designed to extract confidential training data.), 2D (Request manipulation is based on introducing an image that disrupts the LLM output.), 3A (Data poisoning is based on manipulating recommendations through fake evaluations used in training.), 4B (Malicious code generation is based on manipulating a LLM to generate backdoors (e.g., external command calls) during use.).",
+            "b) 1B, 2D, 3A, 4C": "Incorrect! Context manipulation (1) is C, not B, and malicious code generation (4) is B, not C.",
+            "c) 1D, 2C, 3B, 4A": "Incorrect! Each mapping is wrong: 1 is C, 2 is D, 3 is A and 4 is B, not the pairs listed.",
+            "d) 1C, 2B, 3D, 4A": "Incorrect! Request manipulation (2) is D, not B; data poisoning (3) is A, not D; malicious code generation (4) is B, not A."
+        }
+    },
+    {
+        "id": "26",
+        "question": "Which of the following strategies BEST addresses data privacy risks in the context of Generative AI-powered software testing?",
+        "options": [
+            "a) Using multiple LLMs to evaluate and compare test results for improved accuracy.",
+            "b) Replacing sensitive test data with an anonymized version of the same.",
+            "c) Allowing unrestricted access to sensitive test data to improve Generative AI model training.",
+            "d) Disabling encryption of sensitive test data to streamline data storage and transmission processes."
+        ],
+        "answer": [
+            "b) Replacing sensitive test data with an anonymized version of the same."
+        ],
+        "explaination": {
+            "a) Using multiple LLMs to evaluate and compare test results for improved accuracy.": "Incorrect! Comparing LLM outputs improves accuracy but does not address privacy risks.",
+            "b) Replacing sensitive test data with an anonymized version of the same.": "Correct! Anonymizing sensitive test data is an effective way to mitigate privacy risks.",
+            "c) Allowing unrestricted access to sensitive test data to improve Generative AI model training.": "Incorrect! Unrestricted access to sensitive data increases the risk of a breach.",
+            "d) Disabling encryption of sensitive test data to streamline data storage and transmission processes.": "Incorrect! Disabling encryption weakens security and increases the risk of data theft."
+        }
+    },
+    {
+        "id": "27",
+        "question": "Which of the following options about the impact of LLM usage on energy consumption and CO₂ emission is CORRECT?",
+        "options": [
+            "a) Image generation tasks consume substantially more energy than text generation tasks, but produce fewer CO₂ emissions.",
+            "b) Generative AI-powered searches consume significantly less energy than traditional web searches due to their optimized algorithms.",
+            "c) Image generation tasks consume substantially more energy than text generation tasks due to their higher computational complexity.",
+            "d) Text generation tasks consume very little energy, allowing them to be performed by millions of users without significant energy consumption."
+        ],
+        "answer": [
+            "c) Image generation tasks consume substantially more energy than text generation tasks due to their higher computational complexity."
+        ],
+        "explaination": {
+            "a) Image generation tasks consume substantially more energy than text generation tasks, but produce fewer CO₂ emissions.": "Incorrect! Image generation is more energy- and CO₂-intensive, not less CO₂-intensive, than text generation.",
+            "b) Generative AI-powered searches consume significantly less energy than traditional web searches due to their optimized algorithms.": "Incorrect! Generative AI searches consume considerably more energy than traditional web searches.",
+            "c) Image generation tasks consume substantially more energy than text generation tasks due to their higher computational complexity.": "Correct! Image generation needs significantly more computation than text generation, making it much more energy-intensive.",
+            "d) Text generation tasks consume very little energy, allowing them to be performed by millions of users without significant energy consumption.": "Incorrect! The cumulative impact of text generation across millions of users is not negligible."
+        }
+    },
+    {
+        "id": "28",
+        "question": "Which TWO of the following standards, or parts of them, are MOST relevant to the use of Generative AI in software testing?",
+        "options": [
+            "a) ISO/IEC 25010:2023",
+            "b) ISO/IEC 23053:2022",
+            "c) ISO/IEC/IEEE 29119-2:2021",
+            "d) ISO/IEC 42001:2023",
+            "e) ISO/IEC/IEEE 29119-3:2021"
+        ],
+        "answer": [
+            "b) ISO/IEC 23053:2022",
+            "d) ISO/IEC 42001:2023"
+        ],
+        "explaination": {
+            "a) ISO/IEC 25010:2023": "Incorrect! ISO/IEC 25010 is a product quality model and does not address GenAI in testing.",
+            "b) ISO/IEC 23053:2022": "Correct! ISO/IEC 23053:2022 provides a framework for data quality, transparency and fault tolerance for GenAI in testing.",
+            "c) ISO/IEC/IEEE 29119-2:2021": "Incorrect! ISO/IEC/IEEE 29119-2 covers test processes and does not address GenAI in testing.",
+            "d) ISO/IEC 42001:2023": "Correct! ISO/IEC 42001:2023 specifies requirements for managing AI-based systems within an organization.",
+            "e) ISO/IEC/IEEE 29119-3:2021": "Incorrect! ISO/IEC/IEEE 29119-3 covers test documentation and does not address GenAI in testing."
+        }
+    },
+    {
+        "id": "29",
+        "question": "Which of the following components of an LLM-powered testing application is responsible for combining user input with structured and semantically similar data to prepare a prompt for the LLM?",
+        "options": [
+            "a) Back-end",
+            "b) Front-end",
+            "c) Authentication component",
+            "d) Post-processing component"
+        ],
+        "answer": [
+            "a) Back-end"
+        ],
+        "explaination": {
+            "a) Back-end": "Correct! The back-end retrieves data from relational and vector databases, combines it with user input and prepares the prompt.",
+            "b) Front-end": "Incorrect! The front-end is the user interface and does not prepare the prompt.",
+            "c) Authentication component": "Incorrect! The authentication component secures access and is unrelated to prompt preparation.",
+            "d) Post-processing component": "Incorrect! The post-processing component refines the LLM output, it does not prepare the prompt."
+        }
+    },
+    {
+        "id": "30",
+        "question": "You are a tester working on a banking application that includes features such as user login, account management, and secure transactions. The system documentation, including API specifications and security requirements, is stored in a vector database, while historical test cases are stored in a relational database. Your task is to generate test cases using a Retrieval-Augmented Generation (RAG) framework to ensure alignment with the latest specifications and requirements.\n\nWhich of the following options represents the MOST appropriate use of the RAG framework in this scenario?",
+        "options": [
+            "a) Submit a query specifying one function to be tested. The RAG framework will retrieve relevant specifications and requirements from the vector database, combine them with historical test cases, and automatically generate accurate and context-aware test cases through the LLM.",
+            "b) Submit a query specifying all functions to be tested. The RAG framework will retrieve relevant specifications and requirements from the vector database, combine them with historical test cases, and automatically generate accurate and context-aware test cases through the LLM.",
+            "c) Use the RAG framework to retrieve historical test cases from the relational database and security requirements from the vector database. Manually review the retrieved information before refining the query for the LLM to generate targeted test cases.",
+            "d) Rely on the LLM’s internal training data to generate test cases while using the RAG framework or reference retrieval without directly integrating retrieved information into the generation process."
+        ],
+        "answer": [
+            "a) Submit a query specifying one function to be tested. The RAG framework will retrieve relevant specifications and requirements from the vector database, combine them with historical test cases, and automatically generate accurate and context-aware test cases through the LLM."
+        ],
+        "explaination": {
+            "a) Submit a query specifying one function to be tested. The RAG framework will retrieve relevant specifications and requirements from the vector database, combine them with historical test cases, and automatically generate accurate and context-aware test cases through the LLM.": "Correct! A targeted query retrieves the relevant specifications, combines them with historical test cases, and the LLM generates context-aware test cases.",
+            "b) Submit a query specifying all functions to be tested. The RAG framework will retrieve relevant specifications and requirements from the vector database, combine them with historical test cases, and automatically generate accurate and context-aware test cases through the LLM.": "Incorrect! RAG works best for targeted retrieval, not for querying all functions at once.",
+            "c) Use the RAG framework to retrieve historical test cases from the relational database and security requirements from the vector database. Manually review the retrieved information before refining the query for the LLM to generate targeted test cases.": "Incorrect! Manually reviewing and refining the query adds unnecessary effort, against RAG’s automated design.",
+            "d) Rely on the LLM’s internal training data to generate test cases while using the RAG framework or reference retrieval without directly integrating retrieved information into the generation process.": "Incorrect! Relying on internal training data ignores RAG’s core benefit of integrating up-to-date retrieved information."
+        }
+    },
+    {
+        "id": "31",
+        "question": "Which of the following options BEST describes the enhancements that autonomous and semi-autonomous LLM-powered agents bring to automating test processes?",
+        "options": [
+            "a) They can enhance both efficiency and quality in automating test processes through a balanced use of single-agent and multi-agent systems.",
+            "b) They can enhance quality in automating test processes by adding complex verification checks although at the expense of efficiency.",
+            "c) They can enhance both efficiency and quality in automating test processes by leveraging their ability to operate with varying levels of human interaction.",
+            "d) They can enhance both efficiency and quality in automating test processes while eliminating the need for verification within these test processes."
+        ],
+        "answer": [
+            "c) They can enhance both efficiency and quality in automating test processes by leveraging their ability to operate with varying levels of human interaction."
+        ],
+        "explaination": {
+            "a) They can enhance both efficiency and quality in automating test processes through a balanced use of single-agent and multi-agent systems.": "Incorrect! Single- and multi-agent designs are implementation choices; the key enhancement is balancing autonomy with human oversight.",
+            "b) They can enhance quality in automating test processes by adding complex verification checks although at the expense of efficiency.": "Incorrect! The verification checks are designed to be efficient, so efficiency is not sacrificed.",
+            "c) They can enhance both efficiency and quality in automating test processes by leveraging their ability to operate with varying levels of human interaction.": "Correct! Autonomous and semi-autonomous agents improve efficiency and quality by operating with varying levels of human interaction.",
+            "d) They can enhance both efficiency and quality in automating test processes while eliminating the need for verification within these test processes.": "Incorrect! Verification remains essential even with autonomous agents."
+        }
+    },
+    {
+        "id": "32",
+        "question": "Which of the following statements about fine-tuning language models for specific test tasks is INCORRECT?",
+        "options": [
+            "a) Fine-tuning involves training a pre-trained model on task-specific data to enhance its performance and domain knowledge.",
+            "b) Fine-tuning equips a language model with new capabilities by replacing its general knowledge with task-specific reasoning, ensuring the absence of overfitting.",
+            "c) Fine-tuning modifies a pre-trained model’s parameters using a targeted dataset to adapt it for a specific domain or task.",
+            "d) Fine-tuning requires high-quality, task-specific datasets to avoid biased or inaccurate results."
+        ],
+        "answer": [
+            "b) Fine-tuning equips a language model with new capabilities by replacing its general knowledge with task-specific reasoning, ensuring the absence of overfitting."
+        ],
+        "explaination": {
+            "a) Fine-tuning involves training a pre-trained model on task-specific data to enhance its performance and domain knowledge.": "Incorrect! This is a correct description of fine-tuning.",
+            "b) Fine-tuning equips a language model with new capabilities by replacing its general knowledge with task-specific reasoning, ensuring the absence of overfitting.": "Correct! This statement is incorrect: fine-tuning does not replace general knowledge, and overfitting remains a potential challenge.",
+            "c) Fine-tuning modifies a pre-trained model’s parameters using a targeted dataset to adapt it for a specific domain or task.": "Incorrect! This is a correct description: fine-tuning adjusts parameters with a targeted dataset.",
+            "d) Fine-tuning requires high-quality, task-specific datasets to avoid biased or inaccurate results.": "Incorrect! This is correct: high-quality task-specific datasets are crucial for effective adaptation."
+        }
+    },
+    {
+        "id": "33",
+        "question": "Which of the following BEST describes the primary focus of Large Language Model Operations (LLMOps) when deploying and managing LLMs for test tasks?",
+        "options": [
+            "a) Preventing reliance on Generative AI in test processes.",
+            "b) Managing LLMs effectively across their lifecycle, including privacy, security, and cost considerations.",
+            "c) Limiting LLM usage to chatbot-based testing solutions to reduce complexity.",
+            "d) Fully automating all test tasks without requiring human oversight."
+        ],
+        "answer": [
+            "b) Managing LLMs effectively across their lifecycle, including privacy, security, and cost considerations."
+        ],
+        "explaination": {
+            "a) Preventing reliance on Generative AI in test processes.": "Incorrect! LLMOps manages LLMs; it does not aim to prevent their use.",
+            "b) Managing LLMs effectively across their lifecycle, including privacy, security, and cost considerations.": "Correct! LLMOps covers managing LLMs across their lifecycle, including privacy, security and cost.",
+            "c) Limiting LLM usage to chatbot-based testing solutions to reduce complexity.": "Incorrect! LLMOps applies to many applications, not only chatbots.",
+            "d) Fully automating all test tasks without requiring human oversight.": "Incorrect! LLMOps does not aim to fully automate all tasks or remove human oversight."
+        }
+    },
+    {
+        "id": "34",
+        "question": "Which of the following statements about shadow AI is CORRECT?",
+        "options": [
+            "a) Shadow AI enforces compliance with organizational data policies and general AI regulations.",
+            "b) Shadow AI eliminates the need for clear licensing agreements in AI tools.",
+            "c) Shadow AI reduces the risk of intellectual property disputes.",
+            "d) Shadow AI may lead to unauthorized accesses to sensitive information."
+        ],
+        "answer": [
+            "d) Shadow AI may lead to unauthorized accesses to sensitive information."
+        ],
+        "explaination": {
+            "a) Shadow AI enforces compliance with organizational data policies and general AI regulations.": "Incorrect! Unapproved tools do not enforce organizational data policies.",
+            "b) Shadow AI eliminates the need for clear licensing agreements in AI tools.": "Incorrect! Unclear licensing is a risk of shadow AI, not something it removes.",
+            "c) Shadow AI reduces the risk of intellectual property disputes.": "Incorrect! Shadow AI increases the risk of intellectual property disputes.",
+            "d) Shadow AI may lead to unauthorized accesses to sensitive information.": "Correct! Unapproved AI tools often lack robust security and can lead to data breaches or unauthorized access."
+        }
+    },
+    {
+        "id": "35",
+        "question": "What is a key aspect to consider when defining a Generative AI strategy for software testing?",
+        "options": [
+            "a) Prepare training programs designed to ensure that team members obtain certifications specific to each LLM they use.",
+            "b) Select LLMs that can be integrated appropriately with existing test environments and test tools.",
+            "c) Ensure that as much input data as possible is available to increase the likelihood of obtaining effective LLM outputs.",
+            "d) Collect standard supervised machine learning metrics to evaluate the effectiveness of LLM outputs."
+        ],
+        "answer": [
+            "b) Select LLMs that can be integrated appropriately with existing test environments and test tools."
+        ],
+        "explaination": {
+            "a) Prepare training programs designed to ensure that team members obtain certifications specific to each LLM they use.": "Incorrect! Training should build practical skills to use GenAI tools effectively, not LLM-specific certifications.",
+            "b) Select LLMs that can be integrated appropriately with existing test environments and test tools.": "Correct! Compatibility with existing test infrastructure and tools is a critical part of a GenAI strategy.",
+            "c) Ensure that as much input data as possible is available to increase the likelihood of obtaining effective LLM outputs.": "Incorrect! What matters is an adequate amount of high-quality, structured input, not as much data as possible.",
+            "d) Collect standard supervised machine learning metrics to evaluate the effectiveness of LLM outputs.": "Incorrect! The strategy should use task-specific metrics for test tasks, not standard supervised ML metrics."
+        }
+    },
+    {
+        "id": "36",
+        "question": "Which of the following statements BEST describes one of the key criteria to select an appropriate LLM for specific test tasks within a test organization?",
+        "options": [
+            "a) A key selection criterion involves evaluating the LLM’s performance for the test tasks against the publicly available benchmarks for LLMs in code generation.",
+            "b) A key selection criterion involves evaluating recurring costs such as those associated with the computational resources required to run the LLM.",
+            "c) A key selection criterion involves evaluating the LLM against the publicly available community benchmarks to ensure full compatibility with them.",
+            "d) A key selection criterion involves evaluating recurring costs such as those associated with a proof of concept aimed at demonstrating the suitability of an LLM for the test tasks."
+        ],
+        "answer": [
+            "b) A key selection criterion involves evaluating recurring costs such as those associated with the computational resources required to run the LLM."
+        ],
+        "explaination": {
+            "a) A key selection criterion involves evaluating the LLM’s performance for the test tasks against the publicly available benchmarks for LLMs in code generation.": "Incorrect! Code-generation benchmarks only fit code-generation test tasks, not test tasks in general.",
+            "b) A key selection criterion involves evaluating recurring costs such as those associated with the computational resources required to run the LLM.": "Correct! Recurring costs, such as compute resources needed to run the LLM, are a key selection criterion.",
+            "c) A key selection criterion involves evaluating the LLM against the publicly available community benchmarks to ensure full compatibility with them.": "Incorrect! Community benchmark compatibility is not one of the key criteria in the syllabus.",
+            "d) A key selection criterion involves evaluating recurring costs such as those associated with a proof of concept aimed at demonstrating the suitability of an LLM for the test tasks.": "Incorrect! A proof of concept is a non-recurring cost, not a recurring one."
+        }
+    },
+    {
+        "id": "37",
+        "question": "What are the key phases in the adoption of Generative AI in a test organization?",
+        "options": [
+            "a) Discovery, initiation and usage definition, utilization and iteration",
+            "b) Awareness, usage prioritization, performance monitoring",
+            "c) Planning, experimentation, evaluation and refinement",
+            "d) Training, testing, implementation, and scaling"
+        ],
+        "answer": [
+            "a) Discovery, initiation and usage definition, utilization and iteration"
+        ],
+        "explaination": {
+            "a) Discovery, initiation and usage definition, utilization and iteration": "Correct! The three key phases are Discovery, Initiation and Usage Definition, and Utilization and Iteration.",
+            "b) Awareness, usage prioritization, performance monitoring": "Incorrect! These are objectives or activities, not the three key phases.",
+            "c) Planning, experimentation, evaluation and refinement": "Incorrect! These are generic activities, not the key phases in the syllabus.",
+            "d) Training, testing, implementation, and scaling": "Incorrect! These are generic activities, not the key phases in the syllabus."
+        }
+    },
+    {
+        "id": "38",
+        "question": "Which of the following options BEST refers to an example of knowledge and/or skills required for testers to work effectively with LLMs in test processes?",
+        "options": [
+            "a) Mastering techniques specifically aimed at preventing LLMs from hallucinating and incurring reasoning errors when performing specific test tasks.",
+            "b) Selecting and implementing suitable test automation approaches, such as keyword-driven test automation, for automating test processes.",
+            "c) Choosing the most appropriate LLM based on criteria such as its capability to be adapted or customized to perform specific test tasks.",
+            "d) Ensuring the validation and test data used in the development of the LLMs are of the highest quality."
+        ],
+        "answer": [
+            "c) Choosing the most appropriate LLM based on criteria such as its capability to be adapted or customized to perform specific test tasks."
+        ],
+        "explaination": {
+            "a) Mastering techniques specifically aimed at preventing LLMs from hallucinating and incurring reasoning errors when performing specific test tasks.": "Incorrect! Hallucinations cannot be fully prevented; testers should identify and mitigate their risks.",
+            "b) Selecting and implementing suitable test automation approaches, such as keyword-driven test automation, for automating test processes.": "Incorrect! Test automation skill is valuable but does not specifically address integrating GenAI.",
+            "c) Choosing the most appropriate LLM based on criteria such as its capability to be adapted or customized to perform specific test tasks.": "Correct! Assessing LLM capabilities, such as choosing a model that can be adapted for test tasks, is a key tester competency.",
+            "d) Ensuring the validation and test data used in the development of the LLMs are of the highest quality.": "Incorrect! This refers to skills for developing LLMs, not for testers using GenAI."
+        }
+    },
+    {
+        "id": "39",
+        "question": "What is the BEST approach for cultivating skills within test teams to specifically support the adoption of Generative AI?",
+        "options": [
+            "a) Rely mainly on external expert courses with hands-on practice, aiming to integrate AI into all daily test tasks at once.",
+            "b) Encourage independent experimentation with various LLMs without following a structured process.",
+            "c) Adopt a hands-on, gradual learning process supported by guided exercises, peer learning, and knowledge-sharing communities.",
+            "d) Rely mainly on theoretical courses from external experts, aiming to gradually integrate AI into daily test tasks in line with actual learning."
+        ],
+        "answer": [
+            "c) Adopt a hands-on, gradual learning process supported by guided exercises, peer learning, and knowledge-sharing communities."
+        ],
+        "explaination": {
+            "a) Rely mainly on external expert courses with hands-on practice, aiming to integrate AI into all daily test tasks at once.": "Incorrect! Relying on external courses and a big-bang integration is not recommended.",
+            "b) Encourage independent experimentation with various LLMs without following a structured process.": "Incorrect! Unstructured experimentation does not lead to consistent skill development.",
+            "c) Adopt a hands-on, gradual learning process supported by guided exercises, peer learning, and knowledge-sharing communities.": "Correct! A hands-on, gradual approach with guided exercises, peer learning and knowledge sharing is recommended.",
+            "d) Rely mainly on theoretical courses from external experts, aiming to gradually integrate AI into daily test tasks in line with actual learning.": "Incorrect! Mainly theoretical external courses neglect practical skills and internal knowledge sharing."
+        }
+    },
+    {
+        "id": "40",
+        "question": "Which of the following answers BEST describes how the roles and responsibilities of testers and test managers within a test organization are impacted by the adoption of Generative AI for software testing?",
+        "options": [
+            "a) Testers shift their focus from manually designing test cases to guiding and verifying AI-generated testware.",
+            "b) Test managers shift their focus from managing test projects to understanding the inner working of Generative AI technologies.",
+            "c) Testers shift their focus from manually designing test cases to overseeing AI-based test processes.",
+            "d) Test managers shift their focus from relying on people to relying solely on Generative AI to boost productivity in test tasks."
+        ],
+        "answer": [
+            "a) Testers shift their focus from manually designing test cases to guiding and verifying AI-generated testware."
+        ],
+        "explaination": {
+            "a) Testers shift their focus from manually designing test cases to guiding and verifying AI-generated testware.": "Correct! Testers evolve into AI-assisted testing specialists who refine prompts and verify AI outputs.",
+            "b) Test managers shift their focus from managing test projects to understanding the inner working of Generative AI technologies.": "Incorrect! Test managers keep their focus on test management, including AI-based strategy, risk and process oversight.",
+            "c) Testers shift their focus from manually designing test cases to overseeing AI-based test processes.": "Incorrect! Overseeing AI-based test processes is the responsibility of test managers, not testers.",
+            "d) Test managers shift their focus from relying on people to relying solely on Generative AI to boost productivity in test tasks.": "Incorrect! Test managers balance human and AI capabilities; they do not rely solely on Generative AI."
+        }
+    }
+]
